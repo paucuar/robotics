@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Salidas generadas por demos
+*.png
+*.jpg
+*.csv
+*.npy
+
+# C++ / CMake (futuros ejercicios)
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+
+# Editores y SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# T3 Code / entorno local
+.t3/
